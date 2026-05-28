@@ -1,3 +1,8 @@
+## Live Demo
+
+https://oneatlas-sigma.vercel.app/
+
+
 # OneAtlas AppSpec Pipeline
 
 Production-focused trial implementation of a multi-stage AI app generation pipeline. It converts a natural language app request into a validated AppSpec with entities, schema, pages, API endpoints, auth rules, integrations, workflow stubs, repair logs, cost tracking, and replayable SSE events.
