@@ -1,0 +1,190 @@
+{
+  "rows": [
+    {
+      "prompt": "Build a CRM for a real estate agency. Agents manage leads, properties, and deals. Admin sees analytics. WhatsApp notifications when a deal closes.",
+      "success": true,
+      "stageFailed": null,
+      "repairStrategies": [],
+      "retryCount": 0,
+      "latencyMs": 5,
+      "estimatedTokenCostUsd": 0,
+      "integrationsDetected": [
+        "whatsapp"
+      ]
+    },
+    {
+      "prompt": "Task manager for an engineering team. Tasks have due dates, assignees, priorities, and status. Team lead gets a Slack message when a task is overdue.",
+      "success": true,
+      "stageFailed": null,
+      "repairStrategies": [],
+      "retryCount": 0,
+      "latencyMs": 1,
+      "estimatedTokenCostUsd": 0,
+      "integrationsDetected": [
+        "slack"
+      ]
+    },
+    {
+      "prompt": "Inventory system for a warehouse. Products, stock movements, suppliers. Low stock triggers an email alert.",
+      "success": true,
+      "stageFailed": null,
+      "repairStrategies": [],
+      "retryCount": 0,
+      "latencyMs": 2,
+      "estimatedTokenCostUsd": 0,
+      "integrationsDetected": [
+        "gmail"
+      ]
+    },
+    {
+      "prompt": "HR tool for a 50-person company. Track employees, leave requests, and performance reviews. Notify manager on Slack when leave is approved.",
+      "success": true,
+      "stageFailed": null,
+      "repairStrategies": [],
+      "retryCount": 0,
+      "latencyMs": 1,
+      "estimatedTokenCostUsd": 0,
+      "integrationsDetected": [
+        "slack"
+      ]
+    },
+    {
+      "prompt": "E-commerce backend. Products, orders, customers, payments via Stripe. Order confirmation sent via Gmail.",
+      "success": true,
+      "stageFailed": null,
+      "repairStrategies": [],
+      "retryCount": 0,
+      "latencyMs": 1,
+      "estimatedTokenCostUsd": 0,
+      "integrationsDetected": [
+        "gmail",
+        "stripe"
+      ]
+    },
+    {
+      "prompt": "Event management platform. Organizers create events, attendees register, QR check-in at the door. Confirmation via WhatsApp.",
+      "success": true,
+      "stageFailed": null,
+      "repairStrategies": [],
+      "retryCount": 0,
+      "latencyMs": 0,
+      "estimatedTokenCostUsd": 0,
+      "integrationsDetected": [
+        "whatsapp"
+      ]
+    },
+    {
+      "prompt": "Project tracker. Projects, milestones, tasks. Sync tasks to Jira. Update a Google Sheet with weekly progress.",
+      "success": true,
+      "stageFailed": null,
+      "repairStrategies": [],
+      "retryCount": 0,
+      "latencyMs": 1,
+      "estimatedTokenCostUsd": 0,
+      "integrationsDetected": [
+        "jira",
+        "google_sheets"
+      ]
+    },
+    {
+      "prompt": "An app.",
+      "success": true,
+      "stageFailed": null,
+      "repairStrategies": [],
+      "retryCount": 0,
+      "latencyMs": 0,
+      "estimatedTokenCostUsd": 0,
+      "integrationsDetected": []
+    },
+    {
+      "prompt": "Build something like Notion for doctors.",
+      "success": true,
+      "stageFailed": null,
+      "repairStrategies": [],
+      "retryCount": 0,
+      "latencyMs": 1,
+      "estimatedTokenCostUsd": 0,
+      "integrationsDetected": [
+        "notion"
+      ]
+    },
+    {
+      "prompt": "A platform with login, payments, roles, real-time chat, file uploads, native mobile, analytics, and a marketplace.",
+      "success": true,
+      "stageFailed": null,
+      "repairStrategies": [],
+      "retryCount": 0,
+      "latencyMs": 1,
+      "estimatedTokenCostUsd": 0,
+      "integrationsDetected": [
+        "stripe"
+      ]
+    },
+    {
+      "prompt": "A CRM but also a project manager but also an invoicing tool.",
+      "success": true,
+      "stageFailed": null,
+      "repairStrategies": [],
+      "retryCount": 0,
+      "latencyMs": 0,
+      "estimatedTokenCostUsd": 0,
+      "integrationsDetected": []
+    },
+    {
+      "prompt": "Task manager, but make it smart.",
+      "success": true,
+      "stageFailed": null,
+      "repairStrategies": [],
+      "retryCount": 0,
+      "latencyMs": 0,
+      "estimatedTokenCostUsd": 0,
+      "integrationsDetected": []
+    }
+  ],
+  "simulationRows": [
+    {
+      "mode": "malformed_json",
+      "success": true,
+      "repairStrategies": [
+        "structural"
+      ],
+      "providerFallbacks": 0,
+      "errors": []
+    },
+    {
+      "mode": "missing_field",
+      "success": true,
+      "repairStrategies": [
+        "field",
+        "consistency"
+      ],
+      "providerFallbacks": 0,
+      "errors": []
+    },
+    {
+      "mode": "broken_relation",
+      "success": true,
+      "repairStrategies": [
+        "field",
+        "consistency"
+      ],
+      "providerFallbacks": 0,
+      "errors": []
+    },
+    {
+      "mode": "bad_integration",
+      "success": true,
+      "repairStrategies": [
+        "consistency"
+      ],
+      "providerFallbacks": 1,
+      "errors": []
+    }
+  ],
+  "summary": {
+    "successRate": "12/12",
+    "mostCommonFailureType": "None in deterministic local run; malformed injected outputs are handled by validation and targeted repair tests.",
+    "weakestStage": "AppSpec generation, because it has the widest cross-layer consistency surface.",
+    "nextFix": "Add live provider contract tests with captured malformed responses per provider before deployment."
+  }
+}
